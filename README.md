@@ -108,10 +108,7 @@ Leet-Code/
 | 1 | **Linear Search** | O(1) | O(n) | O(n) | O(1) | ❌ No |
 | 2 | **Binary Search** | O(1) | O(log n) | O(log n) | O(1) | ✅ Yes |
 | 3 | **Jump Search** | O(1) | O(√n) | O(√n) | O(1) | ✅ Yes |
-| 4 | **Ternary Search** | O(1) | O(log₃ n) | O(log₃ n) | O(1) | ✅ Yes |
-| 5 | **Exponential Search** | O(1) | O(log n) | O(log n) | O(1) | ✅ Yes |
-| 6 | **Interpolation Search** | O(1) | O(log log n) | O(n) | O(1) | ✅ Yes |
-| 7 | **Fibonacci Search** | O(1) | O(log n) | O(log n) | O(1) | ✅ Yes |
+
 
 ### Searching Algorithm Selection
 

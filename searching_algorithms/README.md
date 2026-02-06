@@ -9,10 +9,6 @@ A comprehensive collection of searching algorithms implemented in Python with de
 | 1 | [Linear Search](1_linear_search.py) | O(1) | O(n) | O(n) | O(1) | ❌ No |
 | 2 | [Binary Search](2_binary_search.py) | O(1) | O(log n) | O(log n) | O(1) | ✅ Yes |
 | 3 | [Jump Search](3_jump_search.py) | O(1) | O(√n) | O(√n) | O(1) | ✅ Yes |
-| 4 | [Ternary Search](4_ternary_search.py) | O(1) | O(log₃ n) | O(log₃ n) | O(1) | ✅ Yes |
-| 5 | [Exponential Search](5_exponential_search.py) | O(1) | O(log n) | O(log n) | O(1) | ✅ Yes |
-| 6 | [Interpolation Search](6_interpolation_search.py) | O(1) | O(log log n) | O(n) | O(1) | ✅ Yes |
-| 7 | [Fibonacci Search](7_fibonacci_search.py) | O(1) | O(log n) | O(log n) | O(1) | ✅ Yes |
 
 ## 🚀 Quick Start
 
@@ -44,10 +40,6 @@ Result: Found at index 4
 ### Binary Searches (Require Sorted Array)
 - **Binary Search** - Most common: divide & conquer
 - **Jump Search** - Middle ground: jump + linear
-- **Ternary Search** - Divides by 3 instead of 2
-- **Exponential Search** - Finds range then binary search
-- **Interpolation Search** - Estimates position by value
-- **Fibonacci Search** - Uses Fibonacci numbers for division
 
 ## 🎯 Algorithm Selection Guide
 
@@ -69,28 +61,6 @@ Result: Found at index 4
 - Cache-friendly access patterns
 - Medium-sized arrays
 
-**Use Ternary Search if:**
-- Educational purposes only
-- Comparing search strategies
-- NOT for production use (slower than binary)
-
-**Use Exponential Search if:**
-- Unbounded or infinite arrays
-- Elements likely near beginning
-- Unknown array size
-- Online algorithms
-
-**Use Interpolation Search if:**
-- Uniformly distributed data
-- Integer arrays
-- Want O(log log n) avg case
-- Data is predictable
-
-**Use Fibonacci Search if:**
-- Educational purposes
-- Division by golden ratio needed
-- Special optimization required
-
 ## 📊 Performance Comparison
 
 ```
@@ -99,10 +69,6 @@ Searching in 1,000,000 elements (Sorted Array)
 Linear Search:     500,000 comparisons (worst case)
 Jump Search:       1,414 comparisons
 Binary Search:     20 comparisons
-Interpolation:     4 comparisons (if uniform data)
-Ternary Search:    26 comparisons
-Exponential:       20 comparisons
-Fibonacci:         20 comparisons
 ```
 
 ## 💡 Key Features
@@ -135,10 +101,6 @@ Each algorithm is tested with:
 ### Sorted Data
 - ✅ Binary Search
 - ✅ Jump Search
-- ✅ Ternary Search
-- ✅ Exponential Search
-- ✅ Interpolation Search
-- ✅ Fibonacci Search
 
 ## ⏱️ Complexity Details
 
@@ -156,16 +118,6 @@ Each algorithm is tested with:
 - **Best:** O(1) - Found immediately
 - **Average:** O(√n)
 - **Worst:** O(√n) - Jump size = √n
-
-### Exponential Search
-- **Best:** O(1) - Found in first range
-- **Average:** O(log n) - Logarithmic
-- **Worst:** O(log n) - Always logarithmic
-
-### Interpolation Search
-- **Best:** O(1) - Found immediately
-- **Average:** O(log log n) - On uniform data (VERY fast)
-- **Worst:** O(n) - When data is non-uniform
 
 ## 🔗 How to Use
 
@@ -196,10 +148,7 @@ Each algorithm is tested with:
 | Unsorted data | Linear Search |
 | Small array (<100) | Linear or Binary |
 | Large sorted array | Binary Search |
-| Unbounded array | Exponential Search |
-| Uniform integer data | Interpolation Search |
 | Cache optimization | Jump Search |
-| Educational purposes | Any (pick one) |
 
 ## 📝 Code Quality
 
@@ -219,12 +168,6 @@ All code follows:
 
 ### Intermediate
 3. **Jump Search** - Optimize with jumps
-4. **Exponential Search** - Handle unbounded data
-
-### Advanced
-5. **Ternary Search** - Different partitioning
-6. **Interpolation Search** - Value-based positioning
-7. **Fibonacci Search** - Mathematical approach
 
 ## 🤝 Contributing
 
